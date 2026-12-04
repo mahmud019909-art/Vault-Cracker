@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_smart_vault_auto_opener",
+  "version": "${version}",
+  "name": "FX Smart Vault Auto Opener",
+  "description": "Automatically interacts with a nearby Trial Vault only when its synced loot preview matches your selected target item.",
+  "authors": ["FX"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fx.smartvault.FxSmartVaultAutoOpener"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
